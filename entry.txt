@@ -1,0 +1,1 @@
+Known issue: the inner core rotates 0.1°/year faster than the crust; resync scheduled for the next ice age.
